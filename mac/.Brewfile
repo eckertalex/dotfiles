@@ -1,6 +1,7 @@
 brew "bat"
 brew "clang-format"
 brew "coreutils"
+brew "csvlens"
 brew "fd"
 brew "fzf"
 brew "gh"

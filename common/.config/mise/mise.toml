@@ -1,13 +1,12 @@
 [tools]
-# Tools
-pnpm = "12.18.0"
-"npm:prettier" = "3.10.0"
+pnpm = "12.26.0"
+"npm:prettier" = "3.10.2"
 "github:JohnnyMorganz/StyLua" = "2.6.0"
-"npm:wrangler" = "4.160.1"
-uv = "0.13.7"
-usage = { version = "7.3.0", workflow = "publish-cli.yml" }
-codex = "0.166.0"
-hledger = "1.99.6"
+"npm:wrangler" = "4.171.0"
+uv = "0.13.13"
+usage = { version = "7.5.0", workflow = "publish-cli.yml" }
+codex = "0.174.0"
+hledger = "2.0"
 
 # LSPs
 "github:luals/lua-language-server" = "3.19.2"
@@ -15,16 +14,15 @@ hledger = "1.99.6"
 "npm:typescript" = "7.0.2"
 "npm:vscode-langservers-extracted" = "4.10.0"
 "npm:yaml-language-server" = "2.0.0"
-ruff = "0.17.4"
-ty = "0.0.101"
+ruff = "0.17.6"
+ty = "1.2.0"
 
 # Languages
 go = "1.27.4"
-node = "26.13.1"
+node = "26.14.0"
 python = "3.15.2"
-odin = { version = "dev-2026-10", platforms = { windows-x64 = { bin_path = "dist" } } }
-ols = "dev-2026-10"
+odin = { version = "dev-2026-11", platforms = { windows-x64 = { bin_path = "dist" } } }
+ols = { version = "dev-2026-11", rename_exe = { "ols-*" = "ols", "odinfmt-*" = "odinfmt" } }
 
 [tool_alias]
 pnpm = "npm:pnpm"
-
