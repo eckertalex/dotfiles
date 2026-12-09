@@ -99,7 +99,6 @@ hipatterns.setup({
             },
             group = "MiniHipatternsNote",
         },
-        hex_color = hipatterns.gen_highlighter.hex_color(),
     },
 })
 

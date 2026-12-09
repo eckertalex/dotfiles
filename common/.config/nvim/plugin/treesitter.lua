@@ -71,19 +71,3 @@ vim.api.nvim_create_autocmd("FileType", {
 require("treesitter-context").setup({
     max_lines = 3,
 })
-
-vim.pack.add({ "https://github.com/JoosepAlviste/nvim-ts-context-commentstring" })
-require("ts_context_commentstring").setup({
-    enable_autocmd = false,
-})
-
--- Built-in `gc` resolves 'commentstring' through `vim.filetype.get_option()`,
--- so hook in there to get context-aware comments (e.g. JSX in TSX files)
-local get_option = vim.filetype.get_option
----@diagnostic disable-next-line: duplicate-set-field
-vim.filetype.get_option = function(filetype, option)
-    if option == "commentstring" then
-        return require("ts_context_commentstring.internal").calculate_commentstring() or get_option(filetype, option)
-    end
-    return get_option(filetype, option)
-end

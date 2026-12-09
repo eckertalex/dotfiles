@@ -19,6 +19,9 @@ vim.lsp.enable({
     "yamlls",
 })
 
+-- Renaming an opening tag renames its closing tag (JSX, HTML)
+vim.lsp.linked_editing_range.enable(true)
+
 vim.api.nvim_create_autocmd("LspAttach", {
     group = augroup,
     callback = function(event)
